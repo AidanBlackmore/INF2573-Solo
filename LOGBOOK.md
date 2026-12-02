@@ -12,7 +12,7 @@
 
 | # | Week | Date | Reading(s) | Team decision linked |
 |---|------|------|------------|----------------------|
-| 1 | 2 | Thursday, September 17, 2026 | The North Star Playbook | |
+| 1 | 2 | Thursday, September 17, 2026 | The North Star Playbook | Chose a phone-based, Jackbox-style narrative party game; set North Star metric: friend groups engage in meaningful shared experiences |
 | 2 | 3 | Thursday, September 24, 2026 | Opportunity Solution Trees by Teresa Torres | Aligning on interview questions; moving the product to be local instead of online |
 | 3 | 4 | Thursday, October 1, 2026 | A Framework for Design Thinking by Alex Ryan | |
 | 4 | 5 | Thursday, October 8, 2026 | Quick Reference: Basic Pretotyping Techniques by Tina Seelig and Alberto Savoia | |
@@ -26,6 +26,9 @@
 ## Entry 1
 
 **Date:** Thursday, September 17, 2026
+
+- Our group brainstormed potential project directions all agreeing on the vision of creating an interactive experience for people to get to know each other better. After brainstorming several ideas such as an event planning or finding application we were unanimously intrigued with the idea of making a game as a social experience where user’s choices matter and create that shared experience from a narrative. I suggested utilizing phone functionality similar to Jackbox style party games since it is a quick and universal way to get everyone on board with playing, even if they are not necessarily a “gamer.” The other main inspiration from a narrative branching perspective is Dungeon and Dragons or choose-your-own adventure books.
+- We agreed upon a general North Star metric of “Friend groups can engage in meaningful shared interactions and experiences through the product” while following along the framework outlined in the readings. Input metrics included engagement (such as number of participants per session and interactions completed), level of interaction personalization, and continuity of the shared experience (user’s exploring other narratives beyond the first they experience). In terms of opportunities, we aimed to make it easier for all players to participate rather than simply having someone left on the sidelines as well as increase opportunities for reveals, surprises, and group discussions. Interventions would be the consideration that every player can make at least one choice per round and dynamically adjust the plot based on previous round’s voting results. Being able to save the progress and outcomes would likely be key moving forward.
 
 ## Entry 2
 
