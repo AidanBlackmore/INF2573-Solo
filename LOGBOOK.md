@@ -14,7 +14,7 @@
 |---|------|------|------------|----------------------|
 | 1 | 2 | Thursday, September 17, 2026 | The North Star Playbook | |
 | 2 | 3 | Thursday, September 24, 2026 | Opportunity Solution Trees by Teresa Torres | Aligning on interview questions; moving the product to be local instead of online |
-| 3 | 4 | Thursday, September 24, 2026 | A Framework for Design Thinking by Alex Ryan | |
+| 3 | 4 | Thursday, October 1, 2026 | A Framework for Design Thinking by Alex Ryan | |
 | 4 | 5 | Thursday, October 8, 2026 | Quick Reference: Basic Pretotyping Techniques by Tina Seelig and Alberto Savoia | |
 | 5 | 6 | Thursday, October 15, 2026 | Guidelines for Human-AI Interaction by Amershi et al. | |
 | 6 | 8 | Thursday, November 5, 2026 | Human-Centered AI by Ben Shneiderman | |
