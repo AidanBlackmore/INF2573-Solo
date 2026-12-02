@@ -4,7 +4,7 @@
 **Team project:** The Gathering
 **Group Number:** 4
 
-> A running individual record kept alongside the team project. Each entry ties the week's reading to a decision the team actually made, gives an honest account of my own contribution, reasons about the macro/systemic implications of what we're building, and discloses any AI use. Claude Opus 5.5 was used to create and organize this document. All entry writings are my own.
+> A running individual record kept alongside the team project. Each entry ties the week's reading to a decision the team actually made, gives an honest account of my own contribution, reasons about the macro/systemic implications of what we're building, and discloses any AI use. Claude Opus 5.5 was used to create and organize this document. All entry writings are my own; Claude was used only for minor typo and wording fixes in entries.
 
 ---
 
