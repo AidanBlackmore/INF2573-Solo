@@ -15,8 +15,8 @@
 | 1 | | | | |
 | 2 | 3 | Thursday, September 24, 2026 | Opportunity Solution Trees by Teresa Torres | Aligning on interview questions; moving the product to be local instead of online |
 | 3 | | | | |
-| 4 | | | | |
-| 5 | | Thursday, October 8, 2026 | | |
+| 4 | 5 | Thursday, October 8, 2026 | Quick Reference: Basic Pretotyping Techniques by Tina Seelig and Alberto Savoia | |
+| 5 | | | | |
 | 6 | | | | |
 | 7 | | | | |
 | 8 | | | | |
@@ -37,12 +37,12 @@ Today, we quickly drafted interview questions without AI assistance to interview
 
 ## Entry 4
 
-
-## Entry 5
-
 **Date:** Thursday, October 8, 2026
 
 Today we heavily considered what analytics we needed and set up both Vercel and Supabase hosting followed by PostHog for analytics. We are still facing some difficulties with integrating these smoothly but have noted strong progress since last week. We continue to iterate on our design but still need a more cohesive narrative and some sense of visuals and audio to add before further testing.
+
+## Entry 5
+
 
 ## Entry 6
 
