@@ -1,10 +1,10 @@
 # Logbook — Designing Human Agency in AI Systems (INF2573)
 
 **Author:** Aidan Blackmore
-**Team project:** _TBD_
-**Team members:** _TBD_
+**Team project:** The Gathering
+**Group Number:** 4
 
-> A running individual record kept alongside the team project. Each entry ties the week's reading to a decision the team actually made, gives an honest account of my own contribution, reasons about the macro/systemic implications of what we're building, and discloses any AI use.
+> A running individual record kept alongside the team project. Each entry ties the week's reading to a decision the team actually made, gives an honest account of my own contribution, reasons about the macro/systemic implications of what we're building, and discloses any AI use. Claude Opus 5.5 was used to create and organize this document.
 
 ---
 
