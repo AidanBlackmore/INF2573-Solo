@@ -25,6 +25,7 @@
 
 ## Entry 1
 
+**Date:** Thursday, September 17, 2026
 
 ## Entry 2
 
@@ -34,6 +35,7 @@ Today, we quickly drafted interview questions without AI assistance to interview
 
 ## Entry 3
 
+**Date:** Thursday, October 1, 2026
 
 ## Entry 4
 
@@ -43,11 +45,16 @@ Today we heavily considered what analytics we needed and set up both Vercel and 
 
 ## Entry 5
 
+**Date:** Thursday, October 15, 2026
 
 ## Entry 6
 
+**Date:** Thursday, November 5, 2026
 
 ## Entry 7
 
+**Date:** Thursday, November 12, 2026
 
 ## Entry 8
+
+**Date:** Thursday, November 26, 2026
