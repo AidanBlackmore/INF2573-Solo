@@ -15,7 +15,7 @@
 | 1 | 2 | Thursday, September 17, 2026 | The North Star Playbook | Chose a phone-based, Jackbox-style narrative party game; set North Star metric: friend groups engage in meaningful shared experiences |
 | 2 | 3 | Thursday, September 24, 2026 | Opportunity Solution Trees by Teresa Torres | Aligned on non-leading interview questions; set OST outcome: help friends learn more about each other through shared, low-pressure interactive experience |
 | 3 | 4 | Thursday, October 1, 2026 | A Framework for Design Thinking by Alex Ryan | Built a local phone-connected prototype; mapped the product’s wider system; left open AI use and offline vs. online |
-| 4 | 5 | Thursday, October 8, 2026 | Quick Reference: Basic Pretotyping Techniques by Tina Seelig and Alberto Savoia | |
+| 4 | 5 | Thursday, October 8, 2026 | Quick Reference: Basic Pretotyping Techniques by Tina Seelig and Alberto Savoia | Put the MVP online with Vercel, Supabase and PostHog; shifted direction to increase immersion after testing showed basic story choices were boring |
 | 5 | 6 | Thursday, October 15, 2026 | Guidelines for Human-AI Interaction by Amershi et al. | |
 | 6 | 8 | Thursday, November 5, 2026 | Human-Centered AI by Ben Shneiderman | |
 | 7 | 9 | Thursday, November 12, 2026 | Your AI Product Needs Evals by Hamel Husain | |
@@ -49,6 +49,7 @@
 **Date:** Thursday, October 8, 2026
 
 - Today we heavily considered what analytics we needed and set up both Vercel and Supabase hosting followed by PostHog for analytics. We are still facing some difficulties with integrating these smoothly but have noted strong progress since last week. We continue to iterate on our design but still need a more cohesive narrative and some sense of visuals and audio to add before further testing.
+- The initial “prototype” that I had previously built and mentioned moreso matches the definition of an MVP per Pretotyping Techniques. It was a first iteration of the product with absolute minimum features. This made a testable version for early feedback. This proved to be absolutely necessary as, after adding analytics and putting our platform online, professor feedback and our own internal testing pointed to the fact that we needed to expand and shift our direction. At this point the bare basic mechanic of choosing story options proved boring and did not necessarily lead to discussion. Only funny moments. But this did not align with our north star metric. We needed to increase immersion and consider further game elements.
 
 ## Entry 5
 
