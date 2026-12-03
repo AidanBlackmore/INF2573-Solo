@@ -14,7 +14,7 @@
 |---|------|------|------------|----------------------|
 | 1 | 2 | Thursday, September 17, 2026 | The North Star Playbook | Chose a phone-based, Jackbox-style narrative party game; set North Star metric: friend groups engage in meaningful shared experiences |
 | 2 | 3 | Thursday, September 24, 2026 | Opportunity Solution Trees by Teresa Torres | Aligned on non-leading interview questions; set OST outcome: help friends learn more about each other through shared, low-pressure interactive experience |
-| 3 | 4 | Thursday, October 1, 2026 | A Framework for Design Thinking by Alex Ryan | |
+| 3 | 4 | Thursday, October 1, 2026 | A Framework for Design Thinking by Alex Ryan | Built a local phone-connected prototype; mapped the product’s wider system; left open AI use and offline vs. online |
 | 4 | 5 | Thursday, October 8, 2026 | Quick Reference: Basic Pretotyping Techniques by Tina Seelig and Alberto Savoia | |
 | 5 | 6 | Thursday, October 15, 2026 | Guidelines for Human-AI Interaction by Amershi et al. | |
 | 6 | 8 | Thursday, November 5, 2026 | Human-Centered AI by Ben Shneiderman | |
@@ -40,6 +40,9 @@
 ## Entry 3
 
 **Date:** Thursday, October 1, 2026
+
+- I created with Claude a basic prototype of the product that worked locally and had considered our initial functionalities. Players could connect via their phones and their answers would determine story outcomes. The connectivity and controls were seamless, and we knew this was a good start for further creating the product. But still we were unsure how best to integrate AI, if it all, and whether the product could be handled entirely offline, locally on the user’s device after a download to save game data or operate online through a database. We also were unsure whether players would truly be engaged with the story and how to eventually incorporate more immersive elements like visuals and sound. All of these considerations coupled with the prototype we had left us feeling a bit overwhelmed and a bit lost with whether we could pull it off.
+- With AI assistance, we created the system diagram in which our product exists. The product consists of a shared screen, the game backend, and phone controls. AI components may consist of scenario generation, consequences & narration, summaries, and callbacks. Data would consist of individual choices, session history and potentially group stats. The product would exist within the system of our organization (our design team, AI model provider if used, and content, which exists within the broader scope of outside the room long term affected such as friends not at game night and how friendships evolve over time. Systemic design thinking would mean we must consider all of these elements in which the product exists to better serve our users. With these foundation is place, we could more easily adapt our product as needed or consider new opportunities or directions.
 
 ## Entry 4
 
