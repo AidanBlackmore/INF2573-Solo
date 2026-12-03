@@ -16,7 +16,7 @@
 | 2 | 3 | Thursday, September 24, 2026 | Opportunity Solution Trees by Teresa Torres | Aligned on non-leading interview questions; set OST outcome: help friends learn more about each other through shared, low-pressure interactive experience |
 | 3 | 4 | Thursday, October 1, 2026 | A Framework for Design Thinking by Alex Ryan | Built a local phone-connected prototype; mapped the product’s wider system; left open AI use and offline vs. online |
 | 4 | 5 | Thursday, October 8, 2026 | Quick Reference: Basic Pretotyping Techniques by Tina Seelig and Alberto Savoia | Put the MVP online with Vercel, Supabase and PostHog; shifted direction to increase immersion after testing showed basic story choices were boring |
-| 5 | 6 | Thursday, October 15, 2026 | Guidelines for Human-AI Interaction by Amershi et al. | |
+| 5 | 6 | Thursday, October 15, 2026 | Guidelines for Human-AI Interaction by Amershi et al. | Focused on one Victorian murder-mystery story with a hidden murderer, mini games and player-answered questions; held off on adding AI features |
 | 6 | 8 | Thursday, November 5, 2026 | Human-Centered AI by Ben Shneiderman | |
 | 7 | 9 | Thursday, November 12, 2026 | Your AI Product Needs Evals by Hamel Husain | |
 | 8 | 11 | Thursday, November 26, 2026 | Atlas of AI by Kate Crawford | |
@@ -54,6 +54,9 @@
 ## Entry 5
 
 **Date:** Thursday, October 15, 2026
+
+- Following a whirlwind amount of work, we homed in and focused on one good story experience before considering others. Each of us experimented in our own local files to brainstorm gameplay elements to add. We had aligned only on that it would be interesting for an element of deception to be at play, so one player could be a “murderer” in a murder mystery party, and the others have to vote who they think the murderer is before they eliminate the other players. I focused on creating the interface and interactions that determined on a player’s phone whether they would be a detective or the murderer, including icons and visual cues. A Victorian murder-mystery setting seemed like the obvious setting area to explore first. Other group members focused on creating immersive visuals and sound design. In particular, I tested many of the narration elements and volume controls to ensure consistency. The group aligned on several mini games and a mechanism for guessing who the murderer is based on questions that players answer at the start of the game session. This way, players may be forced to learn more about each other if they don’t know each other well or use information they already know about their friends to see if the information aligns. The murderer also can forge this information to make it seem like the answers pointing to them may refer to another player. These should address the concerns we had the weeks prior and create fun memories and replay-ability.
+- At this point, while we were creating the product together with and through AI, we did not yet have or necessarily need to incorporate AI elements into the product. We were a little hesitant to consider this as it did not seem entirely needed, nor did we want to spend potential money on properly incorporating agentic elements. Nonetheless, many aspects of the Guidelines for Human-AI Interaction proved relevant to our decisions and product development such as “match relevant social norms” building the guessing mechanics and answers based on previous mental models on playground games like Werewolf or video games like Among Us. Remembering Recent Interactions would also be crucial as written user content elements needed to be used throughout the entirety of the game experience to build upon each mini-game round.
 
 ## Entry 6
 
