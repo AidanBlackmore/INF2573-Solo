@@ -13,7 +13,7 @@
 | # | Week | Date | Reading(s) | Team decision linked |
 |---|------|------|------------|----------------------|
 | 1 | 2 | Thursday, September 17, 2026 | The North Star Playbook | Chose a phone-based, Jackbox-style narrative party game; set North Star metric: friend groups engage in meaningful shared experiences |
-| 2 | 3 | Thursday, September 24, 2026 | Opportunity Solution Trees by Teresa Torres | Aligning on interview questions; moving the product to be local instead of online |
+| 2 | 3 | Thursday, September 24, 2026 | Opportunity Solution Trees by Teresa Torres | Aligned on non-leading interview questions; set OST outcome: help friends learn more about each other through shared, low-pressure interactive experience |
 | 3 | 4 | Thursday, October 1, 2026 | A Framework for Design Thinking by Alex Ryan | |
 | 4 | 5 | Thursday, October 8, 2026 | Quick Reference: Basic Pretotyping Techniques by Tina Seelig and Alberto Savoia | |
 | 5 | 6 | Thursday, October 15, 2026 | Guidelines for Human-AI Interaction by Amershi et al. | |
