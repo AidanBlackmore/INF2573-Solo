@@ -18,7 +18,7 @@
 | 4 | 5 | Thursday, October 8, 2026 | Quick Reference: Basic Pretotyping Techniques by Tina Seelig and Alberto Savoia | Put the MVP online with Vercel, Supabase and PostHog; shifted direction to increase immersion after testing showed basic story choices were boring |
 | 5 | 6 | Thursday, October 15, 2026 | Guidelines for Human-AI Interaction by Amershi et al. | Focused on one Victorian murder-mystery story with a hidden murderer, mini games and player-answered questions; held off on adding AI features |
 | 6 | 8 | Thursday, November 5, 2026 | Human-Centered AI by Ben Shneiderman | Chose a submarine setting for the next story; added clearer phone/screen cues after usability testing; explored tapping and timing mini-games |
-| 7 | 9 | Thursday, November 12, 2026 | Your AI Product Needs Evals by Hamel Husain | |
+| 7 | 9 | Thursday, November 12, 2026 | Your AI Product Needs Evals by Hamel Husain | Chose an AI character generator over AI-generated settings; early tests surfaced content and default-appearance issues, showing the need for evals |
 | 8 | 11 | Thursday, November 26, 2026 | Atlas of AI by Kate Crawford | |
 
 ---
@@ -68,6 +68,9 @@
 ## Entry 7
 
 **Date:** Thursday, November 12, 2026
+
+- Although we had mostly settled on not needing to incorporate AI into the product itself, feedback from professors indicated that it would be highly beneficial to consider for taking our product to the next level and would need proper evaluation methodology. We considered the possibility of taking the shell of our mini games and allowing users to generate the setting of their choice, but we also knew that doing this would ensure a lack of consistency in potential usability and less seamless of an onboarding experience as it would take a long time for the program to generate the visuals and all other game elements. It was important that we ensured the consistency of the platform while giving users AI tools that were equally smooth and encouraged “fun” when interacting with people. We had previously added a character system where users chose a character at the start of the game mode, they chose to represent them. Instead, we opted to explore an AI character generator so players could create one that closely resembled them or one that was highly imaginative to spark fun conversations or highlight interests.
+- I performed a series of preliminary usability tests with friends to push the AI to see if certain parameters would be accepted or not. Sexual elements would not be considered, but some gore elements which may not be appropriate to the player setting (such as in a workplace) did exist to some extent such as noting a character was “bleeding.” Furthermore, it was found that the AI tended to assume a default in players whether described or not, that they were male, had glasses, and a beard. In doing so, this highlighted the need for consistent evaluation per the Husain reading. By performing more detailed tests, we can further evaluate the quality, debuff the issues, and change the behaviour of the AI to reflect diverse audiences while maintaining a sense of imagination. We still had to determine what the best way of performing these tests would be and defining grading criteria to ensure more consistent desired outcomes.
 
 ## Entry 8
 
