@@ -17,7 +17,7 @@
 | 3 | 4 | Thursday, October 1, 2026 | A Framework for Design Thinking by Alex Ryan | Built a local phone-connected prototype; mapped the product’s wider system; left open AI use and offline vs. online |
 | 4 | 5 | Thursday, October 8, 2026 | Quick Reference: Basic Pretotyping Techniques by Tina Seelig and Alberto Savoia | Put the MVP online with Vercel, Supabase and PostHog; shifted direction to increase immersion after testing showed basic story choices were boring |
 | 5 | 6 | Thursday, October 15, 2026 | Guidelines for Human-AI Interaction by Amershi et al. | Focused on one Victorian murder-mystery story with a hidden murderer, mini games and player-answered questions; held off on adding AI features |
-| 6 | 8 | Thursday, November 5, 2026 | Human-Centered AI by Ben Shneiderman | |
+| 6 | 8 | Thursday, November 5, 2026 | Human-Centered AI by Ben Shneiderman | Chose a submarine setting for the next story; added clearer phone/screen cues after usability testing; explored tapping and timing mini-games |
 | 7 | 9 | Thursday, November 12, 2026 | Your AI Product Needs Evals by Hamel Husain | |
 | 8 | 11 | Thursday, November 26, 2026 | Atlas of AI by Kate Crawford | |
 
@@ -61,6 +61,9 @@
 ## Entry 6
 
 **Date:** Thursday, November 5, 2026
+
+- Following the midterm presentation and feedback from usability testing sessions that I ran with groups of four players, we started developing the next story for users to dive into as one of our major next steps. We initially considered a sci-fi setting but felt it too close to another competitor. Instead, we opted to explore a submarine and aquatic setting. Concurrently, we also started brainstorming how we could improve the user experience to make intended interactions clearer. We found from testing that players often didn’t know when to look back at their phone or back to the shared screen, so we increased those signals. We wanted to integrate haptic elements such as vibration cues but also found that immediately implementing them was inconsistent. In particular, I was taking the helm on figuring out how to incorporate more immersive elements such as potentially adding visual cues to players being in certain rooms shown on the shared tv. One major issue we were still left with was how to create different mini-games from the first game mode, Marlowe Manor, that were equally approachable and could use user-generated questions. We did not want to simply reskin the first game, but make the gameplay somewhat distinct and worth playing in “addition to,” rather than “instead of.”
+- In Shneiderman’s text, he describes room to build upon “Eight Golden Rules” with an HCAI pattern language. The third describes “Steer by way of interactive control panels” enabling users to interactive controls such as buttons, sliders, and other controls placed on “maps, rooms or imaginary spaces.” We took this into consideration when brainstorming new mini games as Marlowe Manor games were primarily text based. We explored how we could incorporate more tapping and timing elements that fit the theme of a submarine.
 
 ## Entry 7
 
